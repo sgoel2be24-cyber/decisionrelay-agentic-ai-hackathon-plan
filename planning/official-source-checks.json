@@ -1,0 +1,29 @@
+{
+  "scope": "Public source retrieval evidence; not a submission receipt or proof of implementation.",
+  "sources": [
+    {
+      "url": "https://theproductspace.in/ai-hackathon-details",
+      "final_url": "https://theproductspace.in/ai-hackathon-details",
+      "status": 200,
+      "bytes": 93079,
+      "sha256": "17bc13097f4ef84b1354897b79f4307a179cd60754d9119ca8e05184f33db158",
+      "checked_at_utc": "2026-10-31T13:47:27.607797+00:00"
+    },
+    {
+      "url": "https://theproductspace.in/ai-hackathon-details/problem-statement",
+      "final_url": "https://theproductspace.in/ai-hackathon-details/problem-statement",
+      "status": 200,
+      "bytes": 60026,
+      "sha256": "c091a74fe337ad7bb61585090676e91c27380e1a9065365aea8c0ce3b452fb10",
+      "checked_at_utc": "2026-10-31T13:47:28.948573+00:00"
+    },
+    {
+      "url": "https://theproductspace.in/ai-hackathon-details/linkedin-templates",
+      "final_url": "https://theproductspace.in/ai-hackathon-details/linkedin-templates",
+      "status": 200,
+      "bytes": 63550,
+      "sha256": "717409e8ccfdc3193c3c4f691d2845bb1519e224859cb2390a9f605b78337ac6",
+      "checked_at_utc": "2026-10-31T13:47:29.888117+00:00"
+    }
+  ]
+}
